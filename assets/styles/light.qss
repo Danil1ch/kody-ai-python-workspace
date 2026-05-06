@@ -1,0 +1,33 @@
+/* Kody · light workspace */
+ QWidget {
+    background-color: #ffffff;
+    color: #333333;
+    font-family: "Segoe UI";
+    font-size: 13px;
+}
+ QListWidget {
+    background-color: #f3f3f3;
+    border: 1px solid #cccccc;
+}
+ QListWidget::item {
+    padding: 6px;
+}
+ QListWidget::item:selected {
+    background-color: #cce8ff;
+    color: #333333;
+}
+ QPushButton {
+    background-color: #f3f3f3;
+    border: 1px solid #cccccc;
+    border-radius: 3px;
+    padding: 6px 14px;
+    min-height: 22px;
+}
+ QPushButton:hover {
+    border-color: #005fb8;
+    background-color: #e8e8e8;
+}
+ QPlainTextEdit, QTextEdit, QLineEdit {
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+}

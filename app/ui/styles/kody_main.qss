@@ -1,0 +1,207 @@
+/* Главный экран Kody — тёмная тема (референс HTML Claude) */
+QWidget {
+    background-color: #0d0d0d;
+    color: #e0e0e0;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    font-size: 13px;
+}
+
+QFrame#LessonIntroCard {
+    background-color: transparent;
+    border: none;
+}
+
+QFrame#Sidebar {
+    background-color: #111111;
+    border: none;
+}
+
+QFrame#TrackCard {
+    background-color: #141414;
+    border: 1px solid #1a1a1a;
+    border-radius: 8px;
+}
+
+QLabel#TrackCardLabel {
+    color: #444444;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+QLabel#TrackCardValue {
+    color: #7aa2c7;
+    font-size: 12px;
+}
+
+QFrame#LessonHeader {
+    background-color: #111111;
+    border: none;
+    border-bottom: 1px solid #1a1a1a;
+}
+
+QLabel#LHBadge {
+    color: #4fc3f7;
+    background-color: #0a1f30;
+    border: 1px solid #0d3a5a;
+    border-radius: 10px;
+    padding: 2px 8px;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+QLabel#LHTitle {
+    color: #e0e0e0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+QLabel#LHGoal {
+    color: #555555;
+    font-size: 12px;
+}
+
+QLabel#LHStep {
+    color: #444444;
+    font-size: 11px;
+}
+
+QFrame#ChatInputBar {
+    background-color: #111111;
+    border: none;
+    border-top: 1px solid #1a1a1a;
+}
+
+QFrame#CodeLab {
+    background-color: #111111;
+    border: none;
+    border-left: 1px solid #1a1a1a;
+}
+
+QFrame#CodeLabHeader {
+    background-color: #0a0a0a;
+    border: none;
+    border-bottom: 1px solid #1a1a1a;
+}
+
+QFrame#ExpectedCard,
+QFrame#OutputCard {
+    background-color: #0a0a0a;
+    border: none;
+    border-top: 1px solid #1a1a1a;
+}
+
+QFrame#TaskCard {
+    background-color: #0d140f;
+    border: none;
+    border-top: 1px solid #1a2a1a;
+}
+
+QLabel#SectionLabel {
+    color: #555555;
+    font-size: 11px;
+}
+
+QLabel#TaskCardTitle {
+    color: #4ec9b0;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+QLabel#TaskStatus {
+    color: #8b949e;
+    font-size: 11px;
+}
+
+QPushButton#PrimaryButton {
+    background-color: #007acc;
+    border: 1px solid #007acc;
+    border-radius: 6px;
+    padding: 6px 14px;
+    color: white;
+    font-weight: 600;
+}
+
+QPushButton#PrimaryButton:hover {
+    background-color: #0b86d8;
+}
+
+QPushButton#MutedButton {
+    background-color: #141414;
+    border: 1px solid #1e1e1e;
+    border-radius: 6px;
+    padding: 4px 10px;
+    color: #555555;
+}
+
+QPushButton#MutedButton:hover {
+    border-color: #2a2a2a;
+    color: #888888;
+}
+
+QPushButton#TracePrimaryButton {
+    background-color: #0a1825;
+    border: 1px solid #007acc;
+    border-radius: 6px;
+    padding: 6px 12px;
+    color: #4fc3f7;
+}
+
+QPushButton#TracePrimaryButton:hover {
+    background-color: #0d2233;
+}
+
+QPushButton#QuickAction {
+    background-color: #141414;
+    border: 1px solid #1a1a1a;
+    border-radius: 6px;
+    padding: 4px 10px;
+    font-size: 11px;
+    color: #555555;
+}
+
+QPushButton#QuickAction:hover {
+    border-color: #2a2a2a;
+    color: #777777;
+}
+
+QLineEdit,
+QPlainTextEdit,
+QTextEdit {
+    background-color: #141414;
+    border: 1px solid #1e1e1e;
+    border-radius: 8px;
+    color: #d4d4d4;
+    padding: 8px;
+    selection-background-color: #007acc;
+}
+
+QLineEdit:focus,
+QPlainTextEdit:focus,
+QTextEdit:focus {
+    border-color: #007acc;
+}
+
+QScrollArea {
+    border: none;
+    background-color: #0d0d0d;
+}
+
+QTreeWidget {
+    background-color: transparent;
+    border: none;
+    outline: none;
+}
+
+QTreeWidget::item {
+    padding: 4px 0;
+}
+
+QTreeWidget::item:selected {
+    background-color: #0a1825;
+}
+
+QSplitter::handle {
+    background-color: #1a1a1a;
+}

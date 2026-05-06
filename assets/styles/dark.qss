@@ -1,0 +1,44 @@
+/* Kody · VS Code-inspired dark palette */
+ QWidget {
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+    font-family: "Segoe UI";
+    font-size: 13px;
+}
+ QListWidget {
+    background-color: #252526;
+    border: 1px solid #3c3c3c;
+}
+ QListWidget::item {
+    padding: 6px;
+}
+ QListWidget::item:selected {
+    background-color: #094771;
+    color: #d4d4d4;
+}
+ QPushButton {
+    background-color: #2d2d2d;
+    border: 1px solid #3c3c3c;
+    border-radius: 3px;
+    padding: 6px 14px;
+    min-height: 22px;
+}
+ QPushButton:hover {
+    border-color: #007acc;
+    background-color: #333333;
+}
+ QPushButton:pressed {
+    background-color: #1e1e1e;
+}
+ QPushButton:checked {
+    background-color: #0e639c;
+    border-color: #007acc;
+}
+ QPlainTextEdit, QTextEdit, QLineEdit {
+    background-color: #252526;
+    border: 1px solid #3c3c3c;
+}
+ QScrollArea {
+    background-color: #1e1e1e;
+    border: none;
+}

@@ -1,0 +1,30 @@
+# Kody Project Rules
+
+## Code Style
+- Python 3.10+
+- Type hints everywhere
+- Docstrings for all public methods
+- No global variables except constants
+- Max function length: 50 lines
+
+## PyQt6 Rules
+- Never block the main thread (use QThread for AI calls and long operations)
+- Always use signals/slots for cross-widget communication
+- Parent widgets own child widgets (pass parent in constructor)
+- Use layout managers, never fixed positions
+
+## AI Client Rules
+- All API calls in QThread (AIWorker)
+- Always handle timeout and connection errors
+- Never expose API key in logs
+
+## Database Rules
+- Database singleton, passed via constructor
+- All queries in database.py, never raw SQL in UI
+- Always use parameterized queries
+
+## Architecture Rules
+- UI knows nothing about AI client internals
+- AI client knows nothing about UI
+- Database is the single source of truth
+- Config is loaded once at startup
